@@ -1,29 +1,39 @@
 # Movie Search App 🎬
 
-A simple movie search application built using HTML, CSS and JavaScript.
+A simple Movie Search Application built using **HTML, CSS and JavaScript**.  
+It fetches movie information from the **OMDb API** and displays movie details.
 
-This project uses the OMDb API to fetch movie information.
+---
 
-## Features
+## 🚀 Features
 
-• Search movies by name  
-• Displays movie poster  
-• Shows title, year and type  
-• Uses real API data  
+- Search movies by name
+- Displays movie poster
+- Shows movie title, year and type
+- Uses real API data from OMDb
+- Clean and simple UI
 
-## Technologies Used
+---
 
-HTML  
-CSS  
-JavaScript  
-OMDb API  
+## 🛠 Technologies Used
 
-## Screenshot
+- HTML
+- CSS
+- JavaScript
+- OMDb API
 
-![App Screenshot](movie-preview.png)
+---
 
-## How to Run
+## 📸 Application Screenshots
+
+### Home Page
+![Home Page](movie-preview.png)
+
+### Movie Search Result
+![Search Result](movie-preview1.png)
+
+---
+
+## ▶ How to Run the Project
 
 1. Clone the repository
-2. Add your OMDb API key in script.js
-3. Open index.html in browser
